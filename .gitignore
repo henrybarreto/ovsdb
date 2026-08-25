@@ -1,0 +1,5 @@
+.codex
+target/
+.claude/
+CLAUDE.md
+docs/
